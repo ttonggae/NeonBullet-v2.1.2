@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "storm_circuit",
+  "name": "스톰 서킷",
+  "subtitle": "고속 탄환과 측면 진입 특화",
+  "description": "상단 낙하와 좌우 고속 진입이 끊임없이 교차합니다. 경고 마커를 빠르게 확인하고 이동 방향을 계속 바꿔야 합니다.",
+  "difficulty": "기본+",
+  "order": 40,
+  "durationSeconds": 300,
+  "theme": {
+    "background": "#04151A",
+    "backgroundAlt": "#082A31",
+    "grid": "#145563",
+    "accent": "#52F4D1",
+    "danger": "#FFDB52",
+    "bulletPalette": [
+      "#52F4D1",
+      "#4DC7FF",
+      "#FFE45C",
+      "#85FF7A",
+      "#8F9CFF"
+    ]
+  },
+  "phases": [
+    {
+      "at": 0,
+      "name": "약한 방전",
+      "intensity": 1.0,
+      "patterns": [
+        {
+          "type": "rain",
+          "weight": 5
+        },
+        {
+          "type": "side_stream",
+          "weight": 4
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 60,
+      "name": "회로 과전류",
+      "intensity": 1.08,
+      "patterns": [
+        {
+          "type": "side_stream",
+          "weight": 5
+        },
+        {
+          "type": "rain",
+          "weight": 3
+        },
+        {
+          "type": "cross",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 120,
+      "name": "폭풍 전선",
+      "intensity": 1.15,
+      "patterns": [
+        {
+          "type": "rain",
+          "weight": 4
+        },
+        {
+          "type": "wall",
+          "weight": 3
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "at": 180,
+      "name": "연쇄 방전",
+      "intensity": 1.23,
+      "patterns": [
+        {
+          "type": "sniper",
+          "weight": 3
+        },
+        {
+          "type": "cross",
+          "weight": 3
+        },
+        {
+          "type": "side_stream",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "at": 240,
+      "name": "초전도 폭주",
+      "intensity": 1.32,
+      "patterns": [
+        {
+          "type": "boss_wall",
+          "weight": 3
+        },
+        {
+          "type": "rain",
+          "weight": 4
+        },
+        {
+          "type": "sniper",
+          "weight": 3
+        },
+        {
+          "type": "laser",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

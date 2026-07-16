@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "crimson_array",
+  "name": "크림슨 어레이",
+  "subtitle": "레이저와 압박 벽 특화",
+  "description": "붉은 조준선과 측면 압박이 핵심입니다. 경고 위치를 읽고 빈 공간으로 빠르게 이동해야 합니다.",
+  "difficulty": "기본+",
+  "order": 20,
+  "durationSeconds": 300,
+  "theme": {
+    "background": "#14070D",
+    "backgroundAlt": "#2A0B16",
+    "grid": "#5A2033",
+    "accent": "#FF6B85",
+    "danger": "#FF253F",
+    "bulletPalette": [
+      "#FF526D",
+      "#FF9A6B",
+      "#FF376A",
+      "#FFD06A",
+      "#D956FF"
+    ]
+  },
+  "phases": [
+    {
+      "at": 0,
+      "name": "붉은 조준",
+      "intensity": 1.0,
+      "patterns": [
+        {
+          "type": "side_stream",
+          "weight": 4
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 3
+        },
+        {
+          "type": "laser",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 60,
+      "name": "절단선",
+      "intensity": 1.07,
+      "patterns": [
+        {
+          "type": "laser",
+          "weight": 4
+        },
+        {
+          "type": "wall",
+          "weight": 3
+        },
+        {
+          "type": "sniper",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 120,
+      "name": "격자 봉쇄",
+      "intensity": 1.14,
+      "patterns": [
+        {
+          "type": "wall",
+          "weight": 4
+        },
+        {
+          "type": "boss_wall",
+          "weight": 2
+        },
+        {
+          "type": "side_stream",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "at": 180,
+      "name": "다중 조준",
+      "intensity": 1.21,
+      "patterns": [
+        {
+          "type": "sniper",
+          "weight": 4
+        },
+        {
+          "type": "laser",
+          "weight": 4
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 240,
+      "name": "처형 배열",
+      "intensity": 1.3,
+      "patterns": [
+        {
+          "type": "boss_wall",
+          "weight": 4
+        },
+        {
+          "type": "laser",
+          "weight": 4
+        },
+        {
+          "type": "sniper",
+          "weight": 3
+        },
+        {
+          "type": "bloom",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

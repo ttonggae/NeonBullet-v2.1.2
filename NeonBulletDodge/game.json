@@ -1,0 +1,7 @@
+{
+  "name": "네온 코어: 스테이지 생존",
+  "executable": "NeonBulletDodge.exe",
+  "arguments": "",
+  "workingDirectory": ".",
+  "description": "메인 메뉴에서 스테이지를 선택하고 5분 동안 경고 후 발생하는 탄막과 실제 레이저를 피하는 고정 창형 네이티브 탄막 생존 게임입니다. 기존 대비 1.5배 상향된 난이도가 새 기본 기준이며, stages 폴더에 패키지를 추가해 확장할 수 있습니다."
+}

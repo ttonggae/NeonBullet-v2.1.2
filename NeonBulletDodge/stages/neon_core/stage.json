@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "neon_core",
+  "name": "네온 코어",
+  "subtitle": "균형형 기본 스테이지",
+  "description": "상향된 새 기본 난이도를 기준으로 탄환, 벽, 레이저, 나선 패턴이 5분 동안 빠르게 혼합됩니다.",
+  "difficulty": "기본",
+  "order": 10,
+  "durationSeconds": 300,
+  "theme": {
+    "background": "#060A18",
+    "backgroundAlt": "#0A1226",
+    "grid": "#14304A",
+    "accent": "#55E5FF",
+    "danger": "#FF4A60",
+    "bulletPalette": [
+      "#47CFFF",
+      "#FF5C99",
+      "#976CFF",
+      "#FF4C4C",
+      "#63EBC6",
+      "#FFBA47"
+    ]
+  },
+  "phases": [
+    {
+      "at": 0,
+      "name": "초기화",
+      "intensity": 1.0,
+      "patterns": [
+        {
+          "type": "rain",
+          "weight": 4
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 3
+        },
+        {
+          "type": "side_stream",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "at": 60,
+      "name": "교차 구역",
+      "intensity": 1.06,
+      "patterns": [
+        {
+          "type": "rain",
+          "weight": 2
+        },
+        {
+          "type": "ring",
+          "weight": 3
+        },
+        {
+          "type": "cross",
+          "weight": 3
+        },
+        {
+          "type": "laser",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "at": 120,
+      "name": "압축 구역",
+      "intensity": 1.12,
+      "patterns": [
+        {
+          "type": "wall",
+          "weight": 3
+        },
+        {
+          "type": "spiral",
+          "weight": 4
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 2
+        },
+        {
+          "type": "laser",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "at": 180,
+      "name": "코어 폭주",
+      "intensity": 1.2,
+      "patterns": [
+        {
+          "type": "boss_spiral",
+          "weight": 4
+        },
+        {
+          "type": "sniper",
+          "weight": 3
+        },
+        {
+          "type": "laser",
+          "weight": 2
+        },
+        {
+          "type": "cross",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 240,
+      "name": "최종 동기화",
+      "intensity": 1.28,
+      "patterns": [
+        {
+          "type": "boss_wall",
+          "weight": 3
+        },
+        {
+          "type": "bloom",
+          "weight": 4
+        },
+        {
+          "type": "laser",
+          "weight": 2
+        },
+        {
+          "type": "boss_spiral",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

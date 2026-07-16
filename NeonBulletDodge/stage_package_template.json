@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "replace_me",
+  "name": "새 스테이지",
+  "subtitle": "스테이지 콘셉트",
+  "description": "설명",
+  "difficulty": "기본",
+  "order": 100,
+  "durationSeconds": 300,
+  "theme": {
+    "background": "#060A18",
+    "backgroundAlt": "#0A1226",
+    "grid": "#14304A",
+    "accent": "#55E5FF",
+    "danger": "#FF4A60",
+    "bulletPalette": [
+      "#47CFFF",
+      "#FF5C99",
+      "#976CFF"
+    ]
+  },
+  "phases": [
+    {
+      "at": 0,
+      "name": "1구간",
+      "intensity": 1.0,
+      "patterns": [
+        {
+          "type": "rain",
+          "weight": 3
+        },
+        {
+          "type": "aimed_fan",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "at": 60,
+      "name": "2구간",
+      "intensity": 1.08,
+      "patterns": [
+        {
+          "type": "ring",
+          "weight": 3
+        },
+        {
+          "type": "laser",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "at": 120,
+      "name": "3구간",
+      "intensity": 1.14,
+      "patterns": [
+        {
+          "type": "wall",
+          "weight": 3
+        },
+        {
+          "type": "spiral",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "at": 180,
+      "name": "4구간",
+      "intensity": 1.21,
+      "patterns": [
+        {
+          "type": "sniper",
+          "weight": 3
+        },
+        {
+          "type": "boss_spiral",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "at": 240,
+      "name": "최종 구간",
+      "intensity": 1.3,
+      "patterns": [
+        {
+          "type": "boss_wall",
+          "weight": 3
+        },
+        {
+          "type": "bloom",
+          "weight": 4
+        },
+        {
+          "type": "laser",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}
